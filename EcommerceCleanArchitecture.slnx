@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Ecommerce.Application/Ecommerce.Application.csproj" />
+  <Project Path="Ecommerce.Domain/Ecommerce.Domain.csproj" />
+  <Project Path="Ecommerce.Infrastructure/Ecommerce.Infrastructure.csproj" />
+  <Project Path="Ecommerce.Tests/Ecommerce.Tests.csproj" Id="ff450ea3-da31-48e1-a3cf-d57c32bcb86d" />
+  <Project Path="Ecommerce.Web/Ecommerce.Web.csproj" />
+</Solution>
